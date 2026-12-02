@@ -4220,6 +4220,42 @@
     "requestLanguage": "en"
   },
   {
+    "id": 11305,
+    "image": "/app/ip/media/cache/resolve/16_9_300px/uploads/images/image/online/6b09575c9c42e.jpeg",
+    "copyright": null,
+    "courseName": "Artificial Intelligence and Data Science",
+    "courseNameShort": "Artificial Intelligence and Data Science",
+    "academy": "University of Kassel",
+    "city": "Kassel",
+    "languages": [
+      "English"
+    ],
+    "languageLevelGerman": null,
+    "languageLevelEnglish": null,
+    "beginning": "Winter semester, Summer semester",
+    "programmeDuration": "4 semesters",
+    "date": [],
+    "typeCourseDate": "",
+    "costString": null,
+    "tuitionFees": "No tuition fees",
+    "courseType": 2,
+    "isElearning": false,
+    "preparationForDegree": null,
+    "preparationForSubjectGroups": null,
+    "applicationDeadline": "<p><strong>Application period summer semester</strong></p>\r\n\r\n<ul>\r\n\t<li>with foreign certificates: <strong>1 October to 15 January</strong></li>\r\n\t<li>with German certificates: <strong>1 December to 1 March</strong></li>\r\n</ul>\r\n\r\n<p><strong>Application period winter semester</strong></p>\r\n\r\n<ul>\r\n\t<li>with foreign certificates:&nbsp;<strong>1 March to 15 July</strong></li>\r\n\t<li>with German report cards:&nbsp;<strong>1 June to 1 September</strong></li>\r\n</ul>\r\n\r\n<p><strong>Registration deadlines are subject to change. Please check our website for updates.</strong></p>",
+    "isCompleteOnlinePossible": false,
+    "badgeLabel": "",
+    "financialSupport": null,
+    "structuredResearch": null,
+    "supportInternationalStudents": [
+      "Welcome event | Buddy programme | Tutors | Accompanying programme | Specialist counselling | Cultural and linguistic preparation | Visa matters | Help with finding accommodation | Support with registration procedures"
+    ],
+    "subject": "Computer Science",
+    "typeOfElearning": [],
+    "link": "/deutschland/studienangebote/international-programmes/en/detail/11305/",
+    "requestLanguage": "en"
+  },
+  {
     "id": 9890,
     "image": "/app/ip/media/cache/resolve/16_9_300px/uploads/images/image/online/67522ff994b24279451282.jpeg",
     "copyright": "Prof Dr Pavel Rawe",
@@ -5778,42 +5814,6 @@
     "subject": "International Business Administration",
     "typeOfElearning": [],
     "link": "/deutschland/studienangebote/international-programmes/en/detail/6453/",
-    "requestLanguage": "en"
-  },
-  {
-    "id": 4595,
-    "image": "/app/ip/media/cache/resolve/16_9_300px/uploads/images/image/online/69d8decd04d6d.jpeg",
-    "copyright": "DIT Marketing Department",
-    "courseName": "BA International Tourism Management / Health & Medical Tourism",
-    "courseNameShort": "BA Intl. Tourism Management / Health & Medical Tourism",
-    "academy": "Deggendorf Institute of Technology",
-    "city": "Pfarrkirchen",
-    "languages": [
-      "English"
-    ],
-    "languageLevelGerman": null,
-    "languageLevelEnglish": null,
-    "beginning": "Winter semester",
-    "programmeDuration": "7 semesters",
-    "date": [],
-    "typeCourseDate": "",
-    "costString": null,
-    "tuitionFees": "Tuition varies",
-    "courseType": 1,
-    "isElearning": false,
-    "preparationForDegree": null,
-    "preparationForSubjectGroups": null,
-    "applicationDeadline": "Register by 15 July 2027",
-    "isCompleteOnlinePossible": false,
-    "badgeLabel": "",
-    "financialSupport": null,
-    "structuredResearch": null,
-    "supportInternationalStudents": [
-      "Welcome event | Buddy programme | Tutors | Cultural and linguistic preparation | Accompanying programme | Visa matters | Pick-up service"
-    ],
-    "subject": "Hotel, Catering, Tourism",
-    "typeOfElearning": [],
-    "link": "/deutschland/studienangebote/international-programmes/en/detail/4595/",
     "requestLanguage": "en"
   },
   {
@@ -7825,43 +7825,6 @@
     "requestLanguage": "en"
   },
   {
-    "id": 8439,
-    "image": "/app/ip/media/cache/resolve/16_9_300px/uploads/images/image/online/69ca46b07a794.jpeg",
-    "copyright": "DIT Deggendorf",
-    "courseName": "BEng Building Products and Processes",
-    "courseNameShort": "BEng Building Products and Processes",
-    "academy": "Deggendorf Institute of Technology",
-    "city": "Pfarrkirchen",
-    "languages": [
-      "English",
-      "German"
-    ],
-    "languageLevelGerman": null,
-    "languageLevelEnglish": null,
-    "beginning": "Winter semester",
-    "programmeDuration": "8 semesters",
-    "date": [],
-    "typeCourseDate": "",
-    "costString": null,
-    "tuitionFees": "Tuition varies",
-    "courseType": 1,
-    "isElearning": false,
-    "preparationForDegree": null,
-    "preparationForSubjectGroups": null,
-    "applicationDeadline": "Register by 15 July 2027",
-    "isCompleteOnlinePossible": false,
-    "badgeLabel": "",
-    "financialSupport": null,
-    "structuredResearch": null,
-    "supportInternationalStudents": [
-      "Welcome event | Buddy programme | Tutors | Accompanying programme | Specialist counselling | Cultural and linguistic preparation | Visa matters"
-    ],
-    "subject": "Facility Management",
-    "typeOfElearning": [],
-    "link": "/deutschland/studienangebote/international-programmes/en/detail/8439/",
-    "requestLanguage": "en"
-  },
-  {
     "id": 9628,
     "image": "/app/ip/media/cache/resolve/16_9_300px/uploads/images/image/online/6a05a9321854d.jpeg",
     "copyright": "Business Engineering Logistics",
@@ -7895,42 +7858,6 @@
     "subject": "Engineering and Management",
     "typeOfElearning": [],
     "link": "/deutschland/studienangebote/international-programmes/en/detail/9628/",
-    "requestLanguage": "en"
-  },
-  {
-    "id": 7019,
-    "image": "/app/ip/media/cache/resolve/16_9_300px/uploads/images/image/online/69e1eee20a725.jpeg",
-    "copyright": "DIT Marketing Department",
-    "courseName": "BEng Energy Systems Engineering",
-    "courseNameShort": "BEng Energy Systems Engineering",
-    "academy": "Deggendorf Institute of Technology",
-    "city": "Pfarrkirchen",
-    "languages": [
-      "English"
-    ],
-    "languageLevelGerman": null,
-    "languageLevelEnglish": null,
-    "beginning": "Winter semester",
-    "programmeDuration": "7 semesters",
-    "date": [],
-    "typeCourseDate": "",
-    "costString": null,
-    "tuitionFees": "Tuition varies",
-    "courseType": 1,
-    "isElearning": false,
-    "preparationForDegree": null,
-    "preparationForSubjectGroups": null,
-    "applicationDeadline": "Register by 15 July 2027",
-    "isCompleteOnlinePossible": false,
-    "badgeLabel": "",
-    "financialSupport": null,
-    "structuredResearch": null,
-    "supportInternationalStudents": [
-      "Welcome event | Buddy programme | Tutors | Accompanying programme | Cultural and linguistic preparation"
-    ],
-    "subject": "Electrical Engineering",
-    "typeOfElearning": [],
-    "link": "/deutschland/studienangebote/international-programmes/en/detail/7019/",
     "requestLanguage": "en"
   },
   {
@@ -8300,42 +8227,6 @@
       "15"
     ],
     "link": "/deutschland/studienangebote/international-programmes/en/detail/6155/",
-    "requestLanguage": "en"
-  },
-  {
-    "id": 4668,
-    "image": "/app/ip/media/cache/resolve/16_9_300px/uploads/images/image/online/69dce45b03e8f.jpeg",
-    "copyright": "DIT Marketing Department",
-    "courseName": "BEng Industrial Engineering",
-    "courseNameShort": "BEng Industrial Engineering",
-    "academy": "Deggendorf Institute of Technology",
-    "city": "Pfarrkirchen",
-    "languages": [
-      "English"
-    ],
-    "languageLevelGerman": null,
-    "languageLevelEnglish": null,
-    "beginning": "Winter semester",
-    "programmeDuration": "7 semesters",
-    "date": [],
-    "typeCourseDate": "",
-    "costString": null,
-    "tuitionFees": "Tuition varies",
-    "courseType": 1,
-    "isElearning": false,
-    "preparationForDegree": null,
-    "preparationForSubjectGroups": null,
-    "applicationDeadline": "Register by 15 July 2027",
-    "isCompleteOnlinePossible": false,
-    "badgeLabel": "",
-    "financialSupport": null,
-    "structuredResearch": null,
-    "supportInternationalStudents": [
-      "Welcome event | Buddy programme | Tutors | Cultural and linguistic preparation | Accompanying programme"
-    ],
-    "subject": "Engineering and Management",
-    "typeOfElearning": [],
-    "link": "/deutschland/studienangebote/international-programmes/en/detail/4668/",
     "requestLanguage": "en"
   },
   {
@@ -11682,42 +11573,6 @@
     "subject": "Psychology",
     "typeOfElearning": [],
     "link": "/deutschland/studienangebote/international-programmes/en/detail/10000/",
-    "requestLanguage": "en"
-  },
-  {
-    "id": 4822,
-    "image": "/app/ip/media/cache/resolve/16_9_300px/uploads/images/image/online/69d8e49065869.jpeg",
-    "copyright": "DIT Marketing Department",
-    "courseName": "BSc Health Informatics",
-    "courseNameShort": "BSc Health Informatics",
-    "academy": "Deggendorf Institute of Technology",
-    "city": "Pfarrkirchen",
-    "languages": [
-      "English"
-    ],
-    "languageLevelGerman": null,
-    "languageLevelEnglish": null,
-    "beginning": "Winter semester",
-    "programmeDuration": "7 semesters",
-    "date": [],
-    "typeCourseDate": "",
-    "costString": null,
-    "tuitionFees": "Tuition varies",
-    "courseType": 1,
-    "isElearning": false,
-    "preparationForDegree": null,
-    "preparationForSubjectGroups": null,
-    "applicationDeadline": "Register by 15 July 2027",
-    "isCompleteOnlinePossible": false,
-    "badgeLabel": "",
-    "financialSupport": null,
-    "structuredResearch": null,
-    "supportInternationalStudents": [
-      "Welcome event | Buddy programme | Tutors | Cultural and linguistic preparation | Accompanying programme"
-    ],
-    "subject": "Medical Informatics",
-    "typeOfElearning": [],
-    "link": "/deutschland/studienangebote/international-programmes/en/detail/4822/",
     "requestLanguage": "en"
   },
   {
@@ -18765,6 +18620,43 @@
     "requestLanguage": "en"
   },
   {
+    "id": 6916,
+    "image": "/app/ip/media/cache/resolve/16_9_300px/uploads/images/image/online/69eb399a78ba9.jpeg",
+    "copyright": null,
+    "courseName": "Data Science",
+    "courseNameShort": "Data Science",
+    "academy": "Chemnitz University of Technology",
+    "city": "Chemnitz",
+    "languages": [
+      "German",
+      "English"
+    ],
+    "languageLevelGerman": null,
+    "languageLevelEnglish": null,
+    "beginning": "Winter semester, Summer semester",
+    "programmeDuration": "4 semesters",
+    "date": [],
+    "typeCourseDate": "",
+    "costString": null,
+    "tuitionFees": "No tuition fees",
+    "courseType": 2,
+    "isElearning": false,
+    "preparationForDegree": null,
+    "preparationForSubjectGroups": null,
+    "applicationDeadline": "Register by 15 July 2027 + 1 more",
+    "isCompleteOnlinePossible": false,
+    "badgeLabel": "",
+    "financialSupport": null,
+    "structuredResearch": null,
+    "supportInternationalStudents": [
+      "Buddy programme | Welcome event"
+    ],
+    "subject": "Applied Mathematics",
+    "typeOfElearning": [],
+    "link": "/deutschland/studienangebote/international-programmes/en/detail/6916/",
+    "requestLanguage": "en"
+  },
+  {
     "id": 7660,
     "image": null,
     "copyright": null,
@@ -18870,43 +18762,6 @@
     "subject": "Computer Science",
     "typeOfElearning": [],
     "link": "/deutschland/studienangebote/international-programmes/en/detail/7636/",
-    "requestLanguage": "en"
-  },
-  {
-    "id": 6916,
-    "image": "/app/ip/media/cache/resolve/16_9_300px/uploads/images/image/online/69eb399a78ba9.jpeg",
-    "copyright": null,
-    "courseName": "Data Science",
-    "courseNameShort": "Data Science",
-    "academy": "Chemnitz University of Technology",
-    "city": "Chemnitz",
-    "languages": [
-      "German",
-      "English"
-    ],
-    "languageLevelGerman": null,
-    "languageLevelEnglish": null,
-    "beginning": "Winter semester, Summer semester",
-    "programmeDuration": "4 semesters",
-    "date": [],
-    "typeCourseDate": "",
-    "costString": null,
-    "tuitionFees": "No tuition fees",
-    "courseType": 2,
-    "isElearning": false,
-    "preparationForDegree": null,
-    "preparationForSubjectGroups": null,
-    "applicationDeadline": "Register by 15 July 2027 + 1 more",
-    "isCompleteOnlinePossible": false,
-    "badgeLabel": "",
-    "financialSupport": null,
-    "structuredResearch": null,
-    "supportInternationalStudents": [
-      "Buddy programme | Welcome event"
-    ],
-    "subject": "Applied Mathematics",
-    "typeOfElearning": [],
-    "link": "/deutschland/studienangebote/international-programmes/en/detail/6916/",
     "requestLanguage": "en"
   },
   {
@@ -40198,6 +40053,42 @@
     "subject": "Electrical Engineering",
     "typeOfElearning": [],
     "link": "/deutschland/studienangebote/international-programmes/en/detail/8524/",
+    "requestLanguage": "en"
+  },
+  {
+    "id": 11304,
+    "image": null,
+    "copyright": null,
+    "courseName": "Interdisciplinary Mathematics — Erasmus Mundus Joint Master's Programme",
+    "courseNameShort": "Interdisciplinary Mathematics",
+    "academy": "Hamburg University of Technology",
+    "city": "Hamburg",
+    "languages": [
+      "English"
+    ],
+    "languageLevelGerman": null,
+    "languageLevelEnglish": null,
+    "beginning": "Winter semester",
+    "programmeDuration": "4 semesters",
+    "date": [],
+    "typeCourseDate": "",
+    "costString": null,
+    "tuitionFees": "Tuition varies",
+    "courseType": 2,
+    "isElearning": false,
+    "preparationForDegree": null,
+    "preparationForSubjectGroups": null,
+    "applicationDeadline": "<p>The 2027 call for applications is open! The deadline is 17 February 2027, 1pm CET</p>",
+    "isCompleteOnlinePossible": false,
+    "badgeLabel": "",
+    "financialSupport": null,
+    "structuredResearch": null,
+    "supportInternationalStudents": [
+      "Welcome event | Tutors | Accompanying programme | Specialist counselling | Cultural and linguistic preparation | Visa matters | Help with finding accommodation | Support with registration procedures"
+    ],
+    "subject": "Applied Mathematics",
+    "typeOfElearning": [],
+    "link": "/deutschland/studienangebote/international-programmes/en/detail/11304/",
     "requestLanguage": "en"
   },
   {
@@ -61968,7 +61859,7 @@
   },
   {
     "id": 9878,
-    "image": null,
+    "image": "/app/ip/media/cache/resolve/16_9_300px/uploads/images/image/online/672a186d820b3165008129.jpeg",
     "copyright": null,
     "courseName": "Master of Science in Management of Smart and Sustainable Energy Systems",
     "courseNameShort": "Management of Smart and Sustainable Energy Systems",
@@ -61989,7 +61880,7 @@
     "isElearning": false,
     "preparationForDegree": null,
     "preparationForSubjectGroups": null,
-    "applicationDeadline": "Register by 15 May 2027",
+    "applicationDeadline": "<p>The following is valid for applicants from: all countries</p>\r\n\r\n<p>For the winter semester: 1 October to 15 May</p>\r\n\r\n<p>Early-bird discount until 12 January</p>",
     "isCompleteOnlinePossible": false,
     "badgeLabel": "",
     "financialSupport": null,
@@ -64482,6 +64373,42 @@
     "subject": "Statistics",
     "typeOfElearning": [],
     "link": "/deutschland/studienangebote/international-programmes/en/detail/10507/",
+    "requestLanguage": "en"
+  },
+  {
+    "id": 8566,
+    "image": "/app/ip/media/cache/resolve/16_9_300px/uploads/images/image/online/6b06a4ac05a56.jpeg",
+    "copyright": null,
+    "courseName": "Master of Science in Stem Cell Medicine",
+    "courseNameShort": "Master of Science in Stem Cell Medicine",
+    "academy": "Ruhr-Universität Bochum",
+    "city": "Bochum",
+    "languages": [
+      "English"
+    ],
+    "languageLevelGerman": null,
+    "languageLevelEnglish": null,
+    "beginning": "Winter semester",
+    "programmeDuration": "3 semesters",
+    "date": [],
+    "typeCourseDate": "",
+    "costString": null,
+    "tuitionFees": "4,567",
+    "courseType": 2,
+    "isElearning": false,
+    "preparationForDegree": null,
+    "preparationForSubjectGroups": null,
+    "applicationDeadline": "<p>The following is valid for applicants from: all countries</p>\r\n\r\n<p>For the winter semester: 1 October to 15 May</p>\r\n\r\n<p>Early-bird discount until 15 January</p>",
+    "isCompleteOnlinePossible": false,
+    "badgeLabel": "",
+    "financialSupport": null,
+    "structuredResearch": null,
+    "supportInternationalStudents": [
+      "Welcome event | Buddy programme | Visa matters"
+    ],
+    "subject": "Human Medicine",
+    "typeOfElearning": [],
+    "link": "/deutschland/studienangebote/international-programmes/en/detail/8566/",
     "requestLanguage": "en"
   },
   {
